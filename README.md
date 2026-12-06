@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/leothecoder0410/dsawithleoceder/tree/master/3310-remove-methods-from-project) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/leothecoder0410/dsawithleoceder/tree/master/3310-remove-methods-from-project) |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/leothecoder0410/dsawithleoceder/tree/master/1331-rank-transform-of-an-array) |
 | [1406-stone-game-iii](https://github.com/leothecoder0410/dsawithleoceder/tree/master/1406-stone-game-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/leothecoder0410/dsawithleoceder/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2097-valid-arrangement-of-pairs) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3312-sorted-gcd-pair-queries](https://github.com/leothecoder0410/dsawithleoceder/tree/master/3312-sorted-gcd-pair-queries) |
@@ -208,4 +211,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/leothecoder0410/dsawithleoceder/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
